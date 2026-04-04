@@ -1,0 +1,72 @@
+{
+  "name": "mev-efficiency",
+  "version": "1.0.1",
+  "description": "开发效率并行工程技能 - 修复版",
+  "author": "MetaEvo Technologies (修复版)",
+  "license": "MIT",
+  "keywords": ["efficiency", "parallel", "wbs", "meta-evo", "productivity", "optimization"],
+  "engines": {
+    "node": ">=16.0.0",
+    "openclaw": ">=2026.4.0"
+  },
+  "main": "scripts/mev_efficiency_simple.py",
+  "scripts": {
+    "start": "python scripts/mev_efficiency_simple.py",
+    "plan": "python scripts/mev_efficiency_simple.py::generate_plan"
+  },
+  "capabilities": ["system-assessment", "task-decomposition", "parallel-planning", "efficiency-analysis"],
+  "permissions": {
+    "read": ["workspace"],
+    "write": ["workspace/plans"],
+    "execute": ["python"]
+  },
+  "configSchema": {
+    "maxParallel": {
+      "type": "number",
+      "default": 4,
+      "description": "最大并行任务数",
+      "minimum": 1,
+      "maximum": 10
+    },
+    "autoOptimize": {
+      "type": "boolean",
+      "default": true,
+      "description": "是否自动优化任务分配"
+    }
+  },
+  "examples": [
+    {
+      "name": "基础使用",
+      "description": "评估系统并生成并行计划",
+      "file": "scripts/mev_efficiency_simple.py"
+    }
+  ],
+  "metrics": {
+    "efficiencyImprovement": {
+      "description": "效率提升百分比",
+      "unit": "%",
+      "target": ">10%"
+    },
+    "parallelUtilization": {
+      "description": "并行利用率",
+      "unit": "%",
+      "target": ">70%"
+    }
+  },
+  "compatibility": {
+    "openclaw": ">=2026.4.0",
+    "python": ">=3.8",
+    "platforms": ["windows", "linux", "macos"]
+  },
+  "security": {
+    "requiresApproval": true,
+    "sandboxed": true,
+    "dataCollection": "none",
+    "privacy": "no-personal-data"
+  },
+  "support": {
+    "docs": "SKILL.md",
+    "issues": "local-workspace"
+  },
+  "tags": ["productivity", "optimization", "parallel", "project-management", "efficiency"]
+}
