@@ -1,0 +1,41 @@
+{
+  "name": "mev-efficiency",
+  "version": "1.0.0",
+  "description": "Development efficiency parallel engineering skill - Improve work efficiency through intelligent parallel planning",
+  "author": "MetaEvo Technologies",
+  "license": "MIT",
+  "keywords": [
+    "efficiency",
+    "parallel",
+    "wbs",
+    "meta-evo",
+    "productivity",
+    "optimization"
+  ],
+  "homepage": "https://meta-evo.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/meta-evo-creator/mev-efficiency.git"
+  },
+  "bugs": {
+    "url": "https://github.com/meta-evo-creator/mev-efficiency/issues"
+  },
+  "main": "scripts/main.py",
+  "dependencies": {
+    "psutil": "^5.9.0",
+    "networkx": "^3.0"
+  },
+  "engines": {
+    "node": ">=16.0.0",
+    "openclaw": ">=2026.4.0"
+  },
+  "compatibility": {
+    "openclaw": ">=2026.4.0",
+    "python": ">=3.8",
+    "platforms": [
+      "windows",
+      "linux",
+      "macos"
+    ]
+  }
+}
