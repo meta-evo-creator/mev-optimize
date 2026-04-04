@@ -1,4 +1,4 @@
-# mev-efficiency v1.0.0
+# mev-efficiency v1.0.2
 
 ## MetaEvo Development Efficiency Skill
 
