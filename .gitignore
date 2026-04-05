@@ -1,0 +1,57 @@
+﻿# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Runtime data
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory
+coverage/
+.nyc_output/
+
+# Logs
+logs
+*.log
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tmp/
+temp/
+
+# Test files
+*.test.js
+*.spec.js
+
+# Config files
+config.local.json
+secrets.json
+
+# OpenClaw specific
+.openclaw-cache/
+.skill-cache/
+
+# Build outputs
+dist/
+build/
+*.exe
+*.dll
