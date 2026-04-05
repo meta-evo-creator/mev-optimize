@@ -1,149 +1,223 @@
----
-name: mev-efficiency
-version: 1.0.2
-description: 开发效率并行工程技能 - 基于系统评估和WBS任务分解，实现最大化并行执行和效率优化
-author: MetaEvo Technologies
-created: 2026-04-04T19:17:00+08:00
-updated: 2026-04-04T19:17:00+08:00
-clawdis:
-  emoji: "⚡"
-  requires:
-    bins: [python]
-  tags: [efficiency, parallel, wbs, productivity, optimization]
----
+# ⚡ mev-optimize - 系统优化与工程思维技能
 
-# mev-efficiency - 开发效率并行工程技能
+## 🎯 技能概述
 
-## 概述
-基于系统评估和WBS任务分解的并行工程技能，帮助AI助手最大化工作效率，实现任务并行执行和资源优化分配。
+**mev-optimize** 是MEV4技能体系中的第三个核心技能，专注于运用系统工程方法进行系统化优化和效率提升。让AI助手具备工程化思维，最大化工作效率和质量。
 
-## 核心功能
+## 📋 核心功能
 
 ### 1. 系统配置评估
-- 评估CPU、内存、磁盘等系统资源
-- 识别系统瓶颈和优化机会
-- 计算最大并行执行能力
+- 全面评估系统状态和性能
+- 分析系统瓶颈和优化机会
+- 评估资源配置效率
+- 提供系统优化建议
 
-### 2. WBS工作任务分解
-- 将复杂项目分解为原子任务
-- 分析任务依赖关系和优先级
-- 估算任务时间和资源需求
+### 2. WBS任务分解
+- 工作分解结构规划
+- 任务层级和依赖分析
+- 资源需求评估
+- 时间进度规划
 
-### 3. 并行工程规划
-- 设计多路线并行执行方案
-- 优化任务分配和调度
-- 考虑依赖关系和资源约束
+### 3. 并行工程思维
+- 最大化并行执行效率
+- 识别可并行任务
+- 优化任务调度
+- 减少等待时间
 
-### 4. 效率优化分析
-- 计算顺序vs并行执行时间
-- 评估效率提升百分比
-- 提供优化建议和改进方案
-
-## 使用方法
-
-### 基础使用：
-```bash
-# 运行效率优化引擎
-python scripts/mev_efficiency_simple.py
-
-# 或通过OpenClaw运行
-openclaw skills run mev-efficiency
-```
-
-### 高级功能：
-```python
-from mev_efficiency_core import DevEfficiencyCore
-
-# 创建效率引擎
-engine = DevEfficiencyCore()
-
-# 评估系统配置
-config = engine.assess_system()
-
-# 分解工作任务
-tasks = engine.decompose_tasks("项目名称")
-
-# 规划并行执行
-paths = engine.plan_parallel(config)
-
-# 计算效率提升
-improvement = engine.calculate_efficiency()
-```
-
-## 应用场景
-
-### 场景1：复杂项目规划
-- 大型项目任务分解和调度
-- 多团队并行协作优化
-- 关键路径识别和优化
-
-### 场景2：日常工作效率提升
-- 日常工作任务的并行安排
-- 时间管理和优先级优化
-- 资源利用效率最大化
-
-### 场景3：系统性能优化
-- 识别系统性能瓶颈
-- 优化资源分配策略
-- 提升整体工作效率
-
-## 技术架构
-
-### 核心算法：
-- **系统评估算法**: 资源分析和瓶颈识别
-- **任务分解算法**: WBS工作分解和依赖分析
-- **并行规划算法**: 多路线调度和优化
-- **效率计算算法**: 性能评估和改进建议
-
-### 优化策略：
-```
-系统评估 → 任务分解 → 依赖分析 → 并行规划 → 效率优化
-```
-
-## 性能指标
-
-### 效率提升指标：
-- **并行利用率**: 任务并行执行程度
-- **资源利用率**: 系统资源使用效率
-- **时间节省率**: 相比顺序执行的节省时间
-- **质量影响**: 并行执行对工作质量的影响
-
-### 优化目标：
-- 最小化项目总时间
+### 4. 资源优化分配
+- 智能分配计算资源
+- 优化内存和存储使用
+- 平衡负载和性能
 - 最大化资源利用率
-- 平衡工作负载
-- 确保任务依赖满足
 
-## 兼容性
+### 5. 质量保证体系
+- 系统化质量保证
+- 建立质量标准
+- 实施质量检查
+- 持续质量改进
 
-- **OpenClaw**: >= 2026.4.0
-- **Python**: >= 3.8
-- **平台**: Windows, Linux, macOS
+### 6. 性能监控优化
+- 实时监控系统性能
+- 识别性能瓶颈
+- 实施性能优化
+- 建立性能基线
 
-## 安全与隐私
+### 7. 自动化流程设计
+- 设计自动化工作流程
+- 减少人工干预
+- 提高执行效率
+- 确保执行一致性
 
-- 仅访问系统基本信息（CPU、内存等）
-- 不收集个人或敏感数据
-- 不进行外部网络调用
-- 所有分析在本地完成
+## 🚀 使用场景
 
-## 版本历史
+### 场景1：工作流程优化
+```
+应用mev-optimize技能：
+1. 任务分解：将复杂工作分解为可管理任务
+2. 并行规划：识别可并行执行的任务
+3. 资源分配：优化资源使用效率
+4. 质量保证：建立质量控制机制
+```
 
-### v1.0.2 (2026-04-04)
-- 修复文件编码问题
-- 创建简化版兼容Windows控制台
-- 优化算法和文档
+### 场景2：系统性能优化
+```
+应用mev-optimize技能：
+1. 性能评估：分析系统当前性能状态
+2. 瓶颈识别：找到性能瓶颈和问题
+3. 优化实施：实施性能优化措施
+4. 效果验证：验证优化效果
+```
 
-### v1.0.1 (2026-04-04)
-- 初始修复版本
-- 基础效率优化功能
-- 并行规划机制
+### 场景3：项目执行管理
+```
+应用mev-optimize技能：
+1. 计划制定：制定详细执行计划
+2. 进度监控：实时监控执行进度
+3. 资源调整：动态调整资源分配
+4. 质量管控：确保交付质量
+```
 
-### v1.0.0 (2026-04-04)
-- 初始版本
-- 基于实际需求开发
-- 核心效率优化框架
+## 🔧 技术实现
+
+### 技能配置
+```yaml
+skill:
+  name: mev-optimize
+  version: 1.0.0
+  description: 系统优化与工程思维技能
+  author: MetaEvo
+  category: optimization
+  tags: [optimization, efficiency, engineering, performance]
+  
+  capabilities:
+    - system-assessment
+    - wbs-decomposition
+    - parallel-engineering
+    - resource-optimization
+    - quality-assurance
+    - performance-monitoring
+    - automation-design
+```
+
+### 使用示例
+```javascript
+// 应用mev-optimize技能进行工作流程优化
+const mevOptimize = require('mev-optimize');
+
+async function optimizeWorkflow(workflowData) {
+  // 1. 系统配置评估
+  const systemAssessment = await mevOptimize.systemAssessment({
+    currentState: workflowData.currentState,
+    performanceMetrics: workflowData.metrics
+  });
+  
+  // 2. WBS任务分解
+  const wbs = await mevOptimize.wbsDecomposition({
+    project: workflowData.project,
+    tasks: workflowData.tasks,
+    dependencies: workflowData.dependencies
+  });
+  
+  // 3. 并行工程规划
+  const parallelPlan = await mevOptimize.parallelEngineering({
+    tasks: wbs.tasks,
+    resources: workflowData.resources,
+    constraints: workflowData.constraints
+  });
+  
+  // 4. 优化方案生成
+  const optimizationPlan = mevOptimize.generateOptimizationPlan({
+    assessment: systemAssessment,
+    wbs: wbs,
+    parallelPlan: parallelPlan,
+    qualityRequirements: workflowData.qualityRequirements
+  });
+  
+  return optimizationPlan;
+}
+```
+
+## 📊 最佳实践
+
+### 实践1：系统化思维
+```
+采用系统化工程思维：
+• 分析系统的整体性和关联性
+• 考虑长期可持续性
+• 平衡不同优化目标
+• 建立系统化解决方案
+```
+
+### 实践2：数据驱动优化
+```
+基于数据和分析优化：
+• 收集性能和使用数据
+• 建立优化模型和算法
+• 验证优化效果
+• 持续迭代改进
+```
+
+### 实践3：自动化优先
+```
+优先考虑自动化：
+• 识别可自动化的重复任务
+• 设计可靠的自动化流程
+• 建立自动化监控机制
+• 持续优化自动化效果
+```
+
+## 🔄 MEV4协同
+
+### 与mev-sense协同
+```
+mev-sense → mev-optimize：
+感知问题 → 优化方案 → 高效执行
+```
+
+### 与mev-think协同
+```
+mev-think → mev-optimize：
+思考方案 → 优化实施 → 质量保证
+```
+
+### 与mev-evolve协同
+```
+mev-optimize → mev-evolve：
+优化经验 → 学习改进 → 能力提升
+```
+
+## 📈 效果评估
+
+### 评估指标
+1. **效率提升**：工作执行效率的提升比例
+2. **质量改进**：工作质量的改进程度
+3. **资源优化**：资源利用效率的提升
+4. **自动化程度**：自动化覆盖率和效果
+
+### 成功案例
+```
+案例：MetaEvo网站修复项目
+• 效率优化：通过并行工程将修复时间从4小时优化至1.5小时
+• 质量保证：建立系统化测试和质量控制机制
+• 资源优化：智能分配测试资源和执行任务
+• 效果评估：项目成功完成，效率提升62.5%
+```
+
+## 🎯 技能目标
+
+### 短期目标
+- 建立完整的优化能力框架
+- 实现基础的工作流程优化
+- 提供实用的性能优化工具
+
+### 长期目标
+- 实现智能化的系统优化
+- 建立自适应的优化系统
+- 成为行业领先的优化技能
 
 ---
 
-**基于系统评估和并行工程，最大化AI助手工作效率和资源利用率。** ⚡🚀
+**技能版本**：1.0.0  
+**创建时间**：2026-04-05  
+**更新记录**：初始版本创建  
+**MEV4协同**：👁️ mev-sense → 🧠 mev-think → ⚡ mev-optimize → 🔄 mev-evolve

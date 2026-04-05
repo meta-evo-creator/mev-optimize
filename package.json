@@ -1,0 +1,38 @@
+﻿{
+    "version":  "1.0.0",
+    "license":  "MIT",
+    "dependencies":  {
+
+                     },
+    "name":  "mev-optimize",
+    "scripts":  {
+                    "start":  "node index.js",
+                    "test":  "node test.js"
+                },
+    "bugs":  {
+                 "url":  "https://github.com/meta-evo-creator/mev-optimize/issues"
+             },
+    "description":  "System Optimization and Engineering Thinking Skill - Part of MEV4 Skill System",
+    "engines":  {
+                    "node":  "\u003e=18.0.0"
+                },
+    "devDependencies":  {
+
+                        },
+    "keywords":  [
+                     "ai",
+                     "assistant",
+                     "mev",
+                     "optimize",
+                     "mev4",
+                     "openclaw",
+                     "skill"
+                 ],
+    "author":  "MetaEvo",
+    "repository":  {
+                       "type":  "git",
+                       "url":  "https://github.com/meta-evo-creator/mev-optimize.git"
+                   },
+    "homepage":  "https://github.com/meta-evo-creator/mev-optimize#readme",
+    "main":  "index.js"
+}
